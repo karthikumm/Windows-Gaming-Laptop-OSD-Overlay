@@ -1,0 +1,28 @@
+AUTOHOTKEY COPYRIGHT AND CREDIT
+===============================
+
+Project:
+Windows Gaming Laptop OSD Overlay
+
+Scripting Language:
+AutoHotkey v2
+
+This project uses AutoHotkey v2 for keyboard shortcuts, battery monitoring,
+power mode switching, Windows power-plan activation, screen brightness
+adjustment, and the on-screen display.
+
+Official AutoHotkey Website:
+https://www.autohotkey.com/
+
+Official AutoHotkey v2 Documentation:
+https://www.autohotkey.com/docs/v2/
+
+Copyright Credit:
+AutoHotkey and its documentation are the work of their respective authors,
+contributors, and copyright holders. AutoHotkey is an independent open-source
+project. This project is not officially affiliated with or endorsed by
+AutoHotkey.
+
+License Reference:
+Refer to the official AutoHotkey project and documentation for AutoHotkey's
+current license and redistribution terms.

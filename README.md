@@ -99,6 +99,14 @@ This project uses **AutoHotkey v2** for keyboard shortcuts, battery monitoring, 
 
 AutoHotkey is an independent open-source project. This project is not officially affiliated with or endorsed by AutoHotkey.
 
+For a separate record of AutoHotkey attribution and licensing references, see [AUTOHOTKEY-CREDITS.txt](AUTOHOTKEY-CREDITS.txt).
+
+## Social Links
+
+- Discord: [https://discord.gg/Q5XZcsafBt](https://discord.gg/Q5XZcsafBt)
+- LinkedIn: [https://www.linkedin.com/in/karthikumm](https://www.linkedin.com/in/karthikumm)
+- Instagram: [https://www.instagram.com/karthikumm](https://www.instagram.com/karthikumm)
+
 ## Installation
 
 ### Step 1: Download and install AutoHotkey v2
