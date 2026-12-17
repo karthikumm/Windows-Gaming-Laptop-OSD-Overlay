@@ -1,3 +1,9 @@
+<img width="1920" height="1080" alt="2026-12-17 20_32_57-Greenshot" src="https://github.com/user-attachments/assets/e0e01bbb-bbf3-496b-b4d7-56dd7baf9e34" />
+<img width="1920" height="1080" alt="2026-12-17 20_33_04-Greenshot" src="https://github.com/user-attachments/assets/eb42ba2c-f53f-4f12-b350-43243bc14f06" />
+<img width="1920" height="1080" alt="2026-12-17 20_33_09-Greenshot" src="https://github.com/user-attachments/assets/880eb8cb-a7c0-4f70-94c3-c2b78d54434a" />
+
+
+
 # Windows Gaming Laptop OSD Overlay
 
 **Windows Gaming Laptop OSD Overlay** is a gaming-style On-Screen Display (OSD) for Windows, created with **AutoHotkey v2**. It displays a centered overlay for quick power-mode changes and battery status notifications.
