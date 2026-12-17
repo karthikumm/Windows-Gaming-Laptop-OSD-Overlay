@@ -1,0 +1,15 @@
+# Windows metadata
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Temporary and backup files
+*.tmp
+*.temp
+*.bak
+*.backup
+*.log
+*.lnk
+
+# macOS metadata
+.DS_Store
