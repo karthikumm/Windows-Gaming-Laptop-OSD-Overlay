@@ -1,0 +1,44 @@
+THIRD-PARTY COMPONENT: AUTOHOTKEY v2.0.34
+=========================================
+
+This folder contains the unmodified AutoHotkey v2.0.34 runtime distribution
+in `runtime/` and matching upstream source snapshots in `source/`.
+
+AutoHotkey is an independent open-source project and is not part of this
+project. The bundled AutoHotkey runtime is distributed under the GNU General
+Public License, version 2. See `runtime/license.txt` for the license text and
+additional third-party notices.
+
+The matching source snapshots are:
+
+- AutoHotkey interpreter and build files: upstream tag `v2.0.34`.
+- AutoHotkey documentation: upstream commit
+  `8b93574cc490169f0da79200fc5b54e4d02992c9`, referenced by the v2.0.34
+  source tree. Its source archive excludes Microsoft's HTML Help Workshop
+  installer and bundled Help Workshop help files; these are not needed to
+  read the HTML documentation.
+- AutoHotkey UX source: upstream commit
+  `957ab9198611c2cf6ee2f9bdee6e681300d1daa1`, referenced by the v2.0.34
+  source tree.
+
+The source archives retain their upstream license and copyright notices. The
+AutoHotkey repository also contains third-party components with their own
+license terms; consult the included notices in the source archives.
+
+Official release:
+https://github.com/AutoHotkey/AutoHotkey/releases/tag/v2.0.34
+
+Official release archive SHA-256:
+a7e5459aff855adb13a82243921c3d19ac773f2b531ce0bcb0eeacd82e20ee41
+
+The SHA-256 above was checked against the official GitHub release asset
+`AutoHotkey_2.0.34.zip`. The files in `runtime/` were verified against that
+archive. The files are provided for convenience; use them under their
+applicable upstream licenses.
+
+The documentation snapshot's upstream license is included at
+`docs/license.htm` inside its source archive. Microsoft's HTML Help Workshop
+is a separate product with its own EULA; its installer and bundled help files
+are not redistributed in the sanitized documentation snapshot. Refer to
+Microsoft's official HTML Help downloads and EULA before obtaining or using
+that tool.

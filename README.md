@@ -101,6 +101,31 @@ AutoHotkey is an independent open-source project. This project is not officially
 
 For a separate record of AutoHotkey attribution and licensing references, see [AUTOHOTKEY-CREDITS.txt](AUTOHOTKEY-CREDITS.txt).
 
+## AutoHotkey v2 Documentation
+
+The repository includes an offline AutoHotkey v2 documentation snapshot that matches the version used for the bundled runtime.
+
+### Read the HTML documentation
+
+1. In the repository, open `third_party/AutoHotkey/v2.0.34/source/AutoHotkeyDocs-8b93574cc490169f0da79200fc5b54e4d02992c9-source.zip`.
+2. Select **Extract All** and extract it to a folder.
+3. Open `AutoHotkeyDocs-2/docs/index.htm` in a web browser.
+4. The documentation license is available at `AutoHotkeyDocs-2/docs/license.htm`.
+
+No compiler or additional software is needed to read the HTML documentation.
+
+### Open the compiled help file
+
+The bundled runtime also includes `third_party/AutoHotkey/v2.0.34/runtime/AutoHotkey.chm`. Double-click it to open the compiled AutoHotkey help.
+
+### About building a CHM file
+
+The source archive intentionally does not include Microsoft's HTML Help Workshop installer or its bundled help files. These are not needed to read the documentation or run this project. To build a CHM file, obtain HTML Help Workshop from [Microsoft's official HTML Help downloads](https://learn.microsoft.com/en-us/previous-versions/windows/desktop/htmlhelp/microsoft-html-help-downloads) and review its [End-User License Agreement](https://learn.microsoft.com/en-us/previous-versions/windows/desktop/htmlhelp/html-help-end-user-license-agreement). Do not install it unless you need to build CHM documentation.
+
+## Third-Party Licenses
+
+The root [LICENSE](LICENSE) applies to this project's own files. Bundled AutoHotkey runtime and documentation files are separate third-party works with their own license terms. See [THIRD-PARTY-NOTICES.txt](third_party/AutoHotkey/v2.0.34/THIRD-PARTY-NOTICES.txt) and the license files included with those components.
+
 ## Social Links
 
 - Discord: [https://discord.gg/Q5XZcsafBt](https://discord.gg/Q5XZcsafBt)
