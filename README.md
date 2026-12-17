@@ -1,14 +1,26 @@
 # Windows Gaming Laptop OSD Overlay
 
-**Windows Gaming Laptop OSD Overlay** is a gaming-style On-Screen Display (OSD) for Windows, created with **AutoHotkey v2**. It displays a centered overlay for quick power-mode changes and battery status notifications.
+**A Windows gaming-style OSD for battery-aware power switching.** Built with AutoHotkey v2, this project monitors battery and charger status, switches Windows power plans when AC power changes, adjusts brightness, and displays centered notifications.
 
-The script helps users:
+[Get v1.0](https://github.com/karthikumm/Windows-Gaming-Laptop-OSD-Overlay/releases/latest) · [Installation](#installation) · [Keyboard shortcuts](#keyboard-shortcuts)
 
-- Switch between ECO, Balanced, and Performance power modes.
-- Automatically respond when the charger is connected or disconnected.
-- Monitor the battery percentage.
-- Receive visual notifications for low battery and battery charge limits.
-- Change screen brightness as part of each power mode.
+> The 80% Battery Limit alert is a reminder only; it does not stop or limit battery charging.
+
+## Contents
+
+- [Features](#features)
+- [Power Modes](#power-modes)
+- [Automatic Charger and Battery Behavior](#automatic-charger-and-battery-behavior)
+- [Keyboard Shortcuts](#keyboard-shortcuts)
+- [Requirements](#requirements)
+- [Quick Start](#quick-start)
+- [Installation](#installation)
+- [Automatic Startup with Windows](#automatic-startup-with-windows)
+- [AutoHotkey v2 Documentation](#autohotkey-v2-documentation)
+- [Troubleshooting](#troubleshooting)
+- [Third-Party Licenses](#third-party-licenses)
+- [Credits and Acknowledgements](#credits-and-acknowledgements)
+- [Social Links](#social-links)
 
 ## Features
 
@@ -86,6 +98,14 @@ All mode HUDs are centered on the screen and automatically hide after 2.5 second
 Brightness changes depend on your laptop or monitor exposing the required Windows WMI brightness interface. Some external monitors, desktops, and virtual machines may not support this brightness-control method.
 
 Battery detection depends on Windows reporting valid battery and AC status. If Windows returns an unavailable battery status, the script skips the corresponding battery check.
+
+## Quick Start
+
+1. Install **AutoHotkey v2.0** from the [official AutoHotkey website](https://www.autohotkey.com/).
+2. Open [the v1.0 release](https://github.com/karthikumm/Windows-Gaming-Laptop-OSD-Overlay/releases/latest), download its **Source code (zip)**, and extract it.
+3. Double-click `Test.ahk`. If Windows asks which app to use, select AutoHotkey v2.
+
+See the [full installation guide](#installation) for verification, troubleshooting, and startup instructions.
 
 ## Built with AutoHotkey v2
 
