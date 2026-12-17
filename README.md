@@ -1,3 +1,9 @@
+<img width="1920" height="1080" alt="2026-12-17 20_32_57-Greenshot" src="https://github.com/user-attachments/assets/e0e01bbb-bbf3-496b-b4d7-56dd7baf9e34" />
+<img width="1920" height="1080" alt="2026-12-17 20_33_04-Greenshot" src="https://github.com/user-attachments/assets/eb42ba2c-f53f-4f12-b350-43243bc14f06" />
+<img width="1920" height="1080" alt="2026-12-17 20_33_09-Greenshot" src="https://github.com/user-attachments/assets/880eb8cb-a7c0-4f70-94c3-c2b78d54434a" />
+
+
+
 # Windows Gaming Laptop OSD Overlay
 
 **A Windows gaming-style OSD for battery-aware power switching.** Built with AutoHotkey v2, this project monitors battery and charger status, switches Windows power plans when AC power changes, adjusts brightness, and displays centered notifications.
